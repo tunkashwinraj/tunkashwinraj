@@ -51,7 +51,7 @@ An AI-run operations control plane where **9 scheduled Claude agents** investiga
 
 ### 💼 Experience
 
-- **Founder & CEO, Neyvo AI** · Aug 2025 – Present
+- **Founder @ Neyvo AI** · Aug 2025 – Present
 - **Founder & Director, Tunk Innovations Pvt. Ltd.** · Oct 2023 – Aug 2024 · Software consulting and services company recognized by Startup India; delivered 15+ client projects
 
 ### 🎓 Education
