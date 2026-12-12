@@ -1,6 +1,6 @@
 # Hi, I'm Ashwin Raj Tunk 👋
 
-**Founder of [Neyvo AI](https://ashwinrajtunk.com)** · Software architect and two-time founder building production AI agents.
+**Founder of [Neyvo AI](https://neyvo.ai/)** · Software architect and two-time founder building production AI agents.
 
 I design and ship AI systems end to end: LLM agent harnesses, real-time voice agents, evaluation loops, and the cloud infrastructure they run on. I like owning a product from the first customer conversation to the code running in production.
 
